@@ -1,0 +1,58 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom, #198d8b, #a6e0df);
+  
+  margin: 0;
+  padding: 0;
+  color: #000; /* <-- Change from white to black */
+  
+}
+h1{
+  margin-left: 30%;
+  font-size: 50px;
+}
+#currentWeather{
+  margin-left: 25%;
+  width: 80%;
+}
+
+.card {
+  background: #fbf9f9dd; /* semi-transparent white */
+  color: #000; /* <-- Ensure text inside card is black */
+  border-radius: 10px;
+  padding: 15px;
+  margin: 10px;
+  box-shadow: 0px 3px 10px rgba(0,0,0,0.1);
+  
+}
+
+.forecast-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-left: 30%;
+}
+
+.search-bar input, .search-bar button {
+  font-size: 16px;
+  color: #fef6f6; /* Input text color */
+  margin-left: 50%;
+  margin-top: 10px;
+}
+.search-bar input{
+  background-color: white;
+  border: none;
+  border-radius: 5px;
+  height: 30px;
+  width: 250px;
+  margin-left: 50%;
+  color: #000;
+  
+}
+/* .searchbtn{
+  margin-top: 20px;
+width: 100px;
+color: white;
+background-color: white;
+
+} */
